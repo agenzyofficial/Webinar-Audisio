@@ -223,7 +223,7 @@ const TAPPE_29 = [
 ];
 const $ = s => document.querySelector(s);
 const canale = "BroadcastChannel" in window ? new BroadcastChannel("pbm-regia") : null;
-let N = 247, note = {}, attuale = 1, finestra = null;
+let N = 248, note = {}, attuale = 1, finestra = null;
 const ordina = l => l.slice().sort((a, b) => a.min - b.min || a.slide - b.slide);
 let tappe = TAPPE_29;
 try { const t = JSON.parse(localStorage.getItem("pbm-regia-tappe")); if (Array.isArray(t)) tappe = ordina(t); } catch (e) {}
